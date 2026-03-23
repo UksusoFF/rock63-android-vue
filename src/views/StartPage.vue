@@ -94,7 +94,7 @@ import { heart, search, starOutline } from "ionicons/icons";
 import { defineComponent } from "vue";
 import { useRouter } from "vue-router";
 
-import { humanDate } from "@/helpers/formatter";
+import { humanDate, weekDayDate } from "@/helpers/formatter";
 import { useAfishaStore } from "@/store/afisha";
 import { useFavoriteStore } from "@/store/favorites";
 import { APIEvent, APIEventExtended, extend } from "@/types/event";
@@ -155,7 +155,7 @@ export default defineComponent({
           );
         })
         .reduce((result: string, event: APIEventExtended) => {
-          const key = humanDate(event.start);
+          const key = `${humanDate(event.start)}, ${weekDayDate(event.start)}`;
 
           if (!(key in result)) result[key] = [];
 

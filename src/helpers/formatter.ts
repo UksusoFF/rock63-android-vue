@@ -3,6 +3,13 @@ import "moment/dist/locale/ru";
 import moment from "moment";
 import { Moment } from "moment/moment";
 
+export function weekDayDate(value: Moment): string {
+  return value
+    .locale("ru")
+    .format("dddd")
+    .toLowerCase();
+}
+
 export function humanDate(value: Moment): string {
   return value
     .locale("ru")

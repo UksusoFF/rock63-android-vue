@@ -33,8 +33,8 @@
           <ion-card-title>
             <p class="event-page-title">{{ apiEvent.title }}</p>
             <p class="event-page-date">
-              {{ humanDateLong(apiEvent.start) }}
-              <span v-if="apiEvent.end">&mdash;<br />{{ humanDateLong(apiEvent.end) }}</span>
+              {{ humanDateLong(apiEvent.start) }} <small>{{ weekDayDate(apiEvent.start) }}</small>
+              <span v-if="apiEvent.end">&nbsp;&mdash;<br />{{ humanDateLong(apiEvent.end) }} <small>{{ weekDayDate(apiEvent.end) }}</small></span>
             </p>
           </ion-card-title>
           <ion-accordion-group v-if="apiEvent.venue">
@@ -133,7 +133,7 @@ import {
 } from "ionicons/icons";
 import { useRoute, useRouter } from "vue-router";
 
-import { humanDateLong } from "@/helpers/formatter";
+import { humanDateLong, weekDayDate } from "@/helpers/formatter";
 import { useAfishaStore } from "@/store/afisha";
 import { useFavoriteStore } from "@/store/favorites";
 import { APIEvent, APIEventExtended, canFavorite, extend } from "@/types/event";
