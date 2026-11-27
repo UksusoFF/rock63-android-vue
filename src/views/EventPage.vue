@@ -93,6 +93,8 @@
             <ion-icon slot="start" :icon="calendarOutline"></ion-icon>
             Добавить в календарь
           </ion-button>
+          <p>&nbsp;</p>
+          <p>&nbsp;</p>
         </ion-card-content>
       </ion-card>
     </ion-content>
