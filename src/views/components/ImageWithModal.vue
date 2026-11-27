@@ -12,13 +12,13 @@
       </ion-toolbar>
     </ion-header>
     <ion-content class="ion-padding">
-      <ion-img :src="img.img_o"></ion-img>
+      <img loading="lazy" decoding="async" :src="img.img_o" />
     </ion-content>
   </ion-modal>
 </template>
 
 <script setup lang="ts">
-import { IonButton, IonButtons, IonContent, IonHeader, IonIcon, IonImg, IonModal, IonToolbar } from "@ionic/vue";
+import { IonButton, IonButtons, IonContent, IonHeader, IonIcon, IonModal, IonToolbar } from "@ionic/vue";
 import { closeOutline } from "ionicons/icons";
 import { PropType, ref } from "vue";
 

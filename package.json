@@ -24,15 +24,15 @@
     "@capacitor/share": "^7.0.2",
     "@capacitor/splash-screen": "^7.0.3",
     "@capacitor/status-bar": "^7.0.3",
-    "@ionic/vue": "^8.0.0",
-    "@ionic/vue-router": "^8.0.0",
-    "axios": "^1.13.6",
+    "@ionic/vue": "^9.0.0",
+    "@ionic/vue-router": "^9.0.0",
+    "axios": "^1.21.1",
     "ionicons": "^7.0.0",
-    "moment": "^2.30.1",
+    "moment": "^2.31.0",
     "pinia": "^3.0.3",
     "pinia-plugin-persistedstate": "^4.5.0",
-    "vue": "^3.3.0",
-    "vue-router": "^4.2.0"
+    "vue": "^3.5.46",
+    "vue-router": "^5.0.0"
   },
   "devDependencies": {
     "@capacitor/assets": "^3.0.5",
