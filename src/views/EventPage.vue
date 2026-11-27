@@ -74,7 +74,7 @@
 
           <template v-if="apiEvent.tickets_url">
             <p>&nbsp;</p>
-            <ion-button expand="block" :href="apiEvent.tickets_url">
+            <ion-button expand="block" :href="apiEvent.tickets_url_encoded">
               <ion-icon slot="start" :icon="ticketOutline"></ion-icon>
               Купить билет
             </ion-button>

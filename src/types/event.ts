@@ -25,6 +25,7 @@ export type APIEventExtended = APIEvent & {
   venue: APIVenue | undefined;
   start: Moment;
   end: Moment | null;
+  tickets_url_encoded: string | undefined;
 };
 
 export function canFavorite(apiEvent: APIEventExtended): boolean {
@@ -40,6 +41,13 @@ export function extend(apiEvent: APIEvent, venues: APIVenue[]): APIEventExtended
 
   e.start = moment.unix(apiEvent.date.s);
   e.end = apiEvent.date.e ? moment.unix(apiEvent.date.e) : null;
+
+  if (e.tickets_url) {
+    const target = encodeURIComponent(btoa(e.tickets_url));
+    const share = encodeURIComponent(btoa(`${e.url}?utm_source=android&utm_term=tickets`));
+
+    e.tickets_url_encoded = `https://rock63.ru/sites/all/ticket.php?target=${target}&share=${share}`;
+  }
 
   return e;
 }
